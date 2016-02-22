@@ -7,8 +7,8 @@ Une partie se joue sur X rounds, les joueurs les plus rapides gagnent le plus de
 ## Cas de défaite
 Si les personnages bougent avant la fin de la musique, ils sont automatiquement éliminés pour le round en cours. Comme il y a nJoueurs-1 "zones safe", le dernier joueur ne gagne pas de points lorsque tous les autres ont atteint une "zone safe".
 
-# Objectifs prioritaire
-* Architecture clients serveurs à l'aide de [kryonet](https://github.com/EsotericSoftware/kryonet)
+# Objectifs prioritaires
+* Architecture client & serveur à l'aide de [kryonet](https://github.com/EsotericSoftware/kryonet)
    * Un programme client
    * Un programme serveur (Celui-ci doit gérer plusieurs parties en même temps)
 * Pouvoirs :
