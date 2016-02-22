@@ -7,4 +7,18 @@ Une partie se joue sur X rounds, les joueurs les plus rapides gagnent le plus de
 ## Cas de défaite
 Si les personnages bougent avant la fin de la musique, ils sont automatiquement éliminés pour le round en cours. Comme il y a nJoueurs-1 "zones safe", le dernier joueur ne gagne pas de points lorsque tous les autres ont atteint une "zone safe".
 
+# Objectifs prioritaire
+* Architecture clients serveurs à l'aide de [kryonet](https://github.com/EsotericSoftware/kryonet)
+   * Un programme client
+   * Un programme serveur (Celui-ci doit gérer plusieurs parties en même temps)
+* Pouvoirs :
+   * Ralentir les autres joueurs
+   * Lancer un projectile
+* Prise en charge de map tiled
+* Mise en place des règles du jeu :
+   * Musique personnalisé
+   * Apparations automatique et intelligente des chaises (Les places là ou il n'ya pas de joueurs)
+   * Gestion de scores pour chaque joueur
+* Design:
+   * Le plus minimaliste possible tout en gardant une certaine élegance
 
