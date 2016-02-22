@@ -22,3 +22,6 @@ Si les personnages bougent avant la fin de la musique, ils sont automatiquement 
 * Design
    * Le plus minimaliste possible tout en gardant une certaine élegance (flat design)
 
+## Nice to have
+* Ajouter d'autres pouvoir pour pimenter le gameplay
+* Améliorer le design
