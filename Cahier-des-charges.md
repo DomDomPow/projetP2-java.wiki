@@ -19,6 +19,6 @@ Si les personnages bougent avant la fin de la musique, ils sont automatiquement 
    * Musique personnalisée
    * Apparations automatique et intelligente des chaises (safe zones) (Là où il n'y a pas de joueurs)
    * Gestion de scores pour chaque joueur
-* Design:
+* Design
    * Le plus minimaliste possible tout en gardant une certaine élegance (flat design)
 
