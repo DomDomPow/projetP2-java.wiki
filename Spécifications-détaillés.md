@@ -29,9 +29,9 @@ Le joueur se déplacera avec les touches WSAD, cependant il n'est pas possible p
 * Ralentissement des autres joueurs
 * Lancer un projectile qui peut ralentir ou stopper un adversaire
 
-Une musique (Qui peut être personnalisé) tourne en boucle jusqu'à un temps déterminer aléatoirement par le serveur. Une fois la musique arrêter les chaises "safe-zones" apparaitront.
+Une musique (Qui peut être personnalisée) tourne en boucle jusqu'à un temps déterminé aléatoirement par le serveur. Une fois la musique arrêtée les chaises "safe-zones" apparaîtront.
 
 ## Design 
-Le design artistique du jeu sera le plus minimaliste possible : les joueurs seront représenté par des points de couleurs et les chaises par des cercles de couleurs également.
+Le design artistique du jeu sera le plus minimaliste possible : les joueurs seront représentés par des points de couleurs et les chaises par des cercles de couleurs également.
 
 Le design de base sera le flat design.
