@@ -19,7 +19,7 @@ Le serveur pourra bien entendu gérer plusieurs parties en même temps. Il devra
 
 Pour simplifier le traitement qui est déjà complexe, les collisions seront gérées du côté client et ne seront pas validées par le serveur, ce qui peut malheureusement permettre à certains malhonnêtes de tricher.
 
-Les déplacements des autres joueurs devront être synchronisés à travers le server. Si ces déplacements sont saccadés, une interpolation linéaire devra être effectué sur les positions. 
+Les déplacements des autres joueurs devront être synchronisés à travers le server. Si ces déplacements sont saccadés, une [interpolation linéaire](https://en.wikipedia.org/wiki/Linear_interpolation) devra être effectué sur les positions. 
 
 Le serveur sera programmé à l'aide de kryonet, qui permet d'envoyer des objects java à travers le réseau. Ce dernier, tout comme le client, devra respecter un protocole de communication qui sera établi en même temps que l'architecture du programme.
 
