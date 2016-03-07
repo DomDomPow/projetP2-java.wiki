@@ -12,7 +12,7 @@ Création d'un jeu codé en java (+javaFX) en réseau permettant de reproduire l
 Le jeu disposera d'une boîte de dialogue à l'exécution du programme afin de rechercher et choisir une partie dans laquelle on pourra se connecter. Une fois dans une partie, l'interface principale du jeu est dévoilée. Pour plus de simplicité la taille de la fenêtre de jeu sera tout d'abord fixée. Le joueur pourra également à l'aide de cette boite de dialogue créer une nouvelle partie.
 
 
-## Multijoueur
+## Architecture multijoueur
 L'architecture de l'application sera de type client/serveur, le serveur sera une application console qui pourra être hébergée soit en local, soit dans un cloud.
 
 Le serveur pourra bien entendu gérer plusieurs parties en même temps. Il devra décider de quand afficher les chaises "safe-zones" et vérifier quel est le joueur qui se trouve sans chaise afin de mettre à jour le score.
