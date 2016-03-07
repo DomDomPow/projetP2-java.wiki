@@ -37,3 +37,6 @@ Une musique (Qui peut être personnalisée) tourne en boucle jusqu'à un temps d
 Le design artistique du jeu sera le plus minimaliste possible : les joueurs seront représentés par des points de couleurs et les chaises par des cercles de couleurs également.
 
 Le design de base sera le flat design.
+
+## Nice to have
+Ajouter d'autres pouvoirs tels que l'inversion des commandes, possibilité de voir les chaises à l'avance.
