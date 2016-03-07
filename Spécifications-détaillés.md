@@ -1,0 +1,30 @@
+# Specs
+
+## Introduction
+Création d'un jeu codé en java (+javaFX) en réseau permettant de reproduire le concept des chaises musicales. Les joueurs clients rejoignent une "room" gérée par un serveur et doivent rejoindre le plus vite possible des "zones safe" en déplaçant leur personnage dès que la musique s'arrête. Les joueurs les plus rapides remportent le plus de points. Le plus lent et les joueurs éliminés en bougeant trop tôt ne gagnent pas de points.
+
+## Technologies
+* GUI : Java FX
+* Réseau : Kryonet
+* Niveau (Environnement) : Tiled
+
+## Interface graphique
+Le jeu disposera d'une boîte de dialogue à l'execution du programme afin de rechercher et choisir une partie à se connecter. Une fois dans une partie l'interface principale du jeu est dévoilé. Pour plus de simplicité la taille de la fenêtre de jeu sera tout d'abord fixé.
+
+
+## Multijoueur
+L'architecture de l'application sera de type client/serveur, le serveur sera une application console qui pourra être héberger soit en local, ou dans un cloud.
+
+Le serveur pourra bien entendu gérer plusieurs parties en même temps. Le serveur devra décider de quand afficher les chaises "safe-zones" et vérifier quel est le joueur qui se trouvera sans chaise afin de mettre à jour le score.
+
+Pour simplifier le traitement qui est déjà complex, les collisions seront gérer du côté client et ne seront pas validées par le serveur, ce qui peut malheuresement permettre à certains malhonnête de tricher.
+
+Les déplacements des autres joueurs devront être synchroniser à travers le server. Si ces déplacements sont sacadés, des lissement de courbes devront être effectué sur les positions. 
+
+Le serveur sera programmer à l'aide de kryonet, qui permet d'envoyer des objects java à travers le réseaux. Ce dernier tout comme le client devra respecter un protocole de communication qui sera établie durant l'architecture du programme.
+
+## Gameplay et pouvoir
+
+
+
+## Design 
