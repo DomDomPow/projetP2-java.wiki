@@ -29,6 +29,8 @@ Le joueur se déplacera avec les touches WSAD. Cependant il n'est pas possible p
 * Ralentissement des autres joueurs
 * Lancer un projectile qui peut ralentir ou stopper un adversaire
 
+Les pouvoirs seront distribué aléatoirement à la fin de chaque "round" à certains joueurs.
+
 Une musique (Qui peut être personnalisée) tourne en boucle jusqu'à un temps déterminé aléatoirement par le serveur. Une fois la musique arrêtée les chaises "safe-zones" apparaîtront.
 
 ## Design 
