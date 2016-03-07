@@ -36,7 +36,7 @@ Les pouvoirs seront distribué aléatoirement à la fin de chaque "round" à cer
 Une musique (Qui peut être personnalisée) tourne en boucle jusqu'à un temps déterminé aléatoirement par le serveur. Une fois la musique arrêtée les chaises "safe-zones" apparaîtront.
 
 ## Design 
-Le design artistique du jeu sera le plus minimaliste possible : les joueurs seront représentés par des points de couleurs et les chaises par des cercles de couleurs également.
+Le design artistique du jeu sera le plus minimaliste possible : les joueurs seront représentés par des points de couleurs et les chaises par des cercles de couleurs également. L'environnement sera également très "épuré".
 
 Le design de base sera le flat design.
 
