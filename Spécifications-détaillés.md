@@ -25,6 +25,13 @@ Le serveur sera programmer à l'aide de kryonet, qui permet d'envoyer des object
 
 ## Gameplay et pouvoir
 
+Le joueur se déplacera avec les touches WSAD, cependant il n'est pas possible pour lui de s'arrêter (Ceci pour dynamiser le jeu). Afin de rendre le gameplay plus intéressant il est possible de récuperer certains pouvoirs durant le jeu tels:
+* Ralentissement des autres joueurs
+* Lancer un projectile qui peut ralentir ou stopper un adversaire
 
+Une musique (Qui peut être personnalisé) tourne en boucle jusqu'à un temps déterminer aléatoirement par le serveur. Une fois la musique arrêter les chaises "safe-zones" apparaitront.
 
 ## Design 
+Le design artistique du jeu sera le plus minimaliste possible : les joueurs seront représenté par des points de couleurs et les chaises par des cercles de couleurs également.
+
+Le design de base sera le flat design.
