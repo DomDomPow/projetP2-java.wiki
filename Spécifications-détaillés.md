@@ -9,15 +9,15 @@ Création d'un jeu codé en java (+javaFX) en réseau permettant de reproduire l
 * Niveau (Environnement) : Tiled
 
 ## Interface graphique
-Le jeu disposera d'une boîte de dialogue à l'execution du programme afin de rechercher et choisir une partie à se connecter. Une fois dans une partie l'interface principale du jeu est dévoilé. Pour plus de simplicité la taille de la fenêtre de jeu sera tout d'abord fixé.
+Le jeu disposera d'une boîte de dialogue à l'exécution du programme afin de rechercher et choisir une partie à se connecter. Une fois dans une partie l'interface principale du jeu est dévoilée. Pour plus de simplicité la taille de la fenêtre de jeu sera tout d'abord fixée.
 
 
 ## Multijoueur
-L'architecture de l'application sera de type client/serveur, le serveur sera une application console qui pourra être héberger soit en local, ou dans un cloud.
+L'architecture de l'application sera de type client/serveur, le serveur sera une application console qui pourra être hébergée soit en local, ou dans un cloud.
 
 Le serveur pourra bien entendu gérer plusieurs parties en même temps. Le serveur devra décider de quand afficher les chaises "safe-zones" et vérifier quel est le joueur qui se trouvera sans chaise afin de mettre à jour le score.
 
-Pour simplifier le traitement qui est déjà complex, les collisions seront gérer du côté client et ne seront pas validées par le serveur, ce qui peut malheuresement permettre à certains malhonnête de tricher.
+Pour simplifier le traitement qui est déjà complexe, les collisions seront gérer du côté client et ne seront pas validées par le serveur, ce qui peut malheureusement permettre à certains malhonnête de tricher.
 
 Les déplacements des autres joueurs devront être synchroniser à travers le server. Si ces déplacements sont sacadés, des lissement de courbes devront être effectué sur les positions. 
 
